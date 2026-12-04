@@ -3,7 +3,7 @@
 Sistema de gestión de librería: inventario de libros (títulos) y red de tiendas de distribución.
 Proyecto final de Programación Web — ITLA.
 
-**Demo en línea:** http://tusitio.atwebpages.com
+**Proyecto en línea:** https://bookmanager.atwebpages.com
 
 ## Funcionalidades
 
@@ -36,18 +36,6 @@ bookmanager/
 ├── assets/                    # CSS y JS de la plantilla
 └── index.php
 ```
-
-## Instalación local
-
-Requisitos: PHP 8 y MySQL (por ejemplo, con Laragon o XAMPP).
-
-1. Clonar el repositorio:
-   ```
-   git clone https://github.com/usuario/bookmanager.git
-   ```
-2. Crear una base de datos llamada `dblibreria` e importar `database/dblibreria.sql`.
-3. Copiar `config/database.example.php` como `config/database.php` y completar host, base de datos, usuario y contraseña.
-4. Servir la carpeta del proyecto con el servidor web (o con `php -S localhost:8000` dentro de ella) y abrirla en el navegador.
 
 ## Despliegue
 
